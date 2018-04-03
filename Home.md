@@ -1,7 +1,3 @@
-# FISCO BCOS知识库
-
-欢迎来到FISCO BCOS知识库专区。
-
 ## 区块链知识&行业动态
 
 * [区块链平台调研与分析报告](https://github.com/FISCO-BCOS/Wiki/tree/master/区块链平台调研与分析报告.pdf)
@@ -10,7 +6,6 @@
 * [漫谈系列：共识机制](https://github.com/FISCO-BCOS/Wiki/tree/master/漫谈共识机制)
 * [漫谈系列：区块链应用后台混合架构介绍](https://github.com/FISCO-BCOS/Wiki/tree/master/漫谈系列：区块链应用后台混合架构介绍)
 * [漫谈系列：聊聊区块链数据的“安全”和“控制权”](https://github.com/FISCO-BCOS/Wiki/tree/master/漫谈系列：聊聊区块链数据的“安全”和“控制权”)
-* [漫谈系列：区块链应用后台“混合架构”介绍](https://github.com/FISCO-BCOS/Wiki/tree/master/漫谈系列：区块链应用后台混合架构介绍)
 
 ## FISCO BCOS特性介绍
 
@@ -37,3 +32,7 @@
 ## 常见问题
 
 * [FISCO BCOS常见问题](https://github.com/FISCO-BCOS/Wiki/tree/master/FISCO%20BCOS常见问题/README.md)
+
+
+
+
