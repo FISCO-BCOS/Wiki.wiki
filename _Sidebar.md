@@ -25,8 +25,8 @@
 
 * [FISCO BCOS应用实践](https://github.com/FISCO-BCOS/Wiki/tree/master/FISCO%20BCOS应用实践.pdf)
 * [存证sample说明](https://github.com/FISCO-BCOS/Wiki/tree/master/存证sample说明)
-* [depotSample说明](https://github.com/FISCO-BCOS/Wiki/tree/master/depotSample)
-* [区块链浏览器说明](https://github.com/FISCO-BCOS/Wiki/tree/master/fisco-bcos-browser)
+* [depotSample说明](https://github.com/FISCO-BCOS/depotSample/blob/master/README.md)
+* [区块链浏览器说明](https://github.com/FISCO-BCOS/fisco-bcos-browser/blob/master/README.md)
 * [FISCO BCOS应用案例微粒贷机构间对账平台](https://github.com/FISCO-BCOS/Wiki/tree/master/【FISCO%20BCOS应用案例】微粒贷机构间对账平台)
 
 ## 常见问题
